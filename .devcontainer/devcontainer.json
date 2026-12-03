@@ -1,0 +1,12 @@
+{
+  "name": "MC-ESP32 Cloud Compiler",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "bash setup.sh",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "MC-ESP32 Server",
+      "onAutoForward": "notify"
+    }
+  }
+}
